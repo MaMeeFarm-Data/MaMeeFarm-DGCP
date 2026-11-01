@@ -369,3 +369,64 @@ more clearly observable.
 The reference does not predict the change.
 
 It allows the change to be seen.
+
+## V4 - Entry #9
+### When Difference Does Not Yet Establish Structural Change
+
+**Observation Period:** October 2026  
+**Recorded:** 1 November 2026
+
+A difference from an established reference
+may become visible before its significance is understood.
+
+An observed deviation
+does not necessarily indicate
+that the underlying structure has changed.
+
+Some differences may be temporary.
+
+Others may remain observable
+across subsequent periods.
+
+At the moment of observation,
+neither outcome can be assumed.
+
+This distinction matters.
+
+A reference point provides
+a basis for identifying difference.
+
+It does not determine
+whether that difference is temporary,
+persistent, or structurally significant.
+
+Continuity must not be presumed.
+
+Neither must transformation.
+
+The presence of a difference
+is an observation.
+
+Its duration remains an open question.
+
+Its cause remains unestablished
+unless supported by independent evidence.
+
+DGCP V4 records this boundary
+without converting uncertainty
+into explanation.
+
+Structural observation requires
+the distinction between
+what has been observed,
+what remains unknown,
+and what cannot yet be concluded.
+
+A difference may be visible.
+
+Its structural meaning
+may remain undetermined.
+
+---
+
+License: DGCP | MMFARM-POL-2025
