@@ -430,3 +430,64 @@ may remain undetermined.
 ---
 
 License: DGCP | MMFARM-POL-2025
+
+---
+
+## V4 - Entry #10
+### When Uncertainty Remains Part of Structural Observation
+
+**Observation Period:** November 2026  
+**Recorded:** 1 December 2026
+
+Continued observation does not necessarily
+resolve uncertainty.
+
+A condition may remain observable
+across successive periods
+while its structural significance
+remains undetermined.
+
+The passage of time
+provides additional context.
+
+It does not independently establish
+cause, permanence, or future direction.
+
+This distinction remains important.
+
+An observable pattern
+may become more familiar
+without becoming more fully understood.
+
+Familiarity is not confirmation.
+
+Persistence is not explanation.
+
+The absence of a conclusion
+does not invalidate
+what has already been observed.
+
+Nor does continued observation
+require uncertainty to disappear.
+
+A reference point remains useful
+even when the significance of a difference
+has not been established.
+
+DGCP V4 preserves this boundary.
+
+What remains unknown
+must remain distinct
+from what has been observed.
+
+Structural observation
+does not require every uncertainty
+to become a conclusion.
+
+Reality may remain observable
+while its structural meaning
+remains open.
+
+---
+
+License: DGCP | MMFARM-POL-2025
