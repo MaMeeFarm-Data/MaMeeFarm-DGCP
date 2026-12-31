@@ -488,6 +488,63 @@ Reality may remain observable
 while its structural meaning
 remains open.
 
+License: DGCP | MMFARM-POL-2025
+
+---
+## V4: Entry #11
+### When Time Does Not Change the Boundaries of Knowledge
+
+**Observation Period:** December 2026  
+**Recorded:** 31 December 2026
+
+Time extends the context
+within which reality can be observed.
+
+It does not remove the boundaries
+of what can be established.
+
+A condition observed in the past
+remains a record of that period.
+
+Subsequent observations
+may provide additional context,
+reveal differences,
+or extend an existing understanding.
+
+They do not retroactively change
+what was established at the time.
+
+Continuity may remain observable.
+
+Uncertainty may remain unresolved.
+
+Neither requires the historical record
+to be rewritten.
+
+The accumulation of knowledge
+does not eliminate its limitations.
+
+What was observed remains distinct
+from what was subsequently understood.
+
+What remains unknown
+must not be converted into certainty
+through the passage of time alone.
+
+DGCP V4 preserves this distinction
+across successive observation periods.
+
+The end of a recording period
+does not establish the end
+of structural observation.
+
+A calendar boundary
+is not a structural conclusion.
+
+The record remains anchored in time.
+
+Observation remains open.
+
 ---
 
 License: DGCP | MMFARM-POL-2025
